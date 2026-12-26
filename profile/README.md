@@ -1,112 +1,50 @@
+<!-- Logo / banner goes here once the design is ready -->
+
 # Fecai Labs
 
-**Engineering next-generation open-source offensive security tools. Precision, automation, and absolute visibility across the digital perimeter.**
+**An open-source security ecosystem — offensive and defensive — built from the ground up. From a single sharp tool to a full working environment.**
 
-Fecai Labs builds small, sharp, dependency-free command line tools for authorised
-security work. Every tool ships as a single static binary or a stdlib-only script,
-covers one attack surface completely, and is backed by an evidence-based test suite.
+Fecai Labs began as a collection of small, dependency-free command-line tools for
+authorised security work. The direction now is bigger: to turn that foundation into a
+complete, open ecosystem a practitioner can actually live in — an operating system, a
+browser, thousands of tools, and the platforms that connect them. We are moving from a
+vision toward a hardened, cohesive whole.
 
-## The toolkit
+## The ecosystem
 
-### Recon and intelligence
-| Tool | Purpose |
-| --- | --- |
-| sprawl | Subdomain enumeration: passive sources, brute force, wildcard filtering |
-| whereorigin | Real origin IP discovery behind CDN and WAF layers |
-| imprint | Web technology fingerprinting from a single request |
-| sonar | Port and service scanning |
-| handlemap | Username correlation across platforms |
-| whoisdiff | Reverse WHOIS and domain intelligence |
-| emailstraw | Email harvesting from public sources |
-| crumbtrail | Paste-site and public leak surface search |
-| exiftrap | Image and document metadata OSINT |
-| metagrub | Document metadata harvesting from target sites |
-| onionwalk | Onion service crawler |
-| beaconmap | Wi-Fi access point surveyor |
-| netglint | Internet-wide banner grabber for authorised ranges |
-| bloodpath | BloodHound attack path query toolkit |
+**Distribution.** An open-source operating system shaped for offensive work and everyday
+use — a single environment that is ready to operate from out of the box, without the usual
+assembly.
 
-### Web and API attacks
-| Tool | Purpose |
-| --- | --- |
-| spark | Reflected cross-site scripting scanner |
-| seep | SQL injection scanner across six database engines |
-| breach | SSTI and command injection scanner |
-| splice | CRLF and response header injection scanner |
-| bounce | Open redirect scanner |
-| ajar | CORS misconfiguration scanner |
-| taint | Server-side prototype pollution scanner |
-| desync | HTTP request smuggling detector |
-| salvo | Template-driven vulnerability scanner |
-| burrow | Recursive content and endpoint fuzzer |
-| nosqlrupt | NoSQL injection: operator scan, bypass, boolean-blind extraction |
-| polyglot | Cross-context injection payload composer |
-| traverse | Path traversal sequence generator and attacker |
-| xxerift | XXE payload forge and out-of-band catch harness |
-| xsleak | Cross-site leak finder |
+**Afaq Browser.** Our own browser: privacy-first, security-aware, and built to be the
+day-to-day front door of the ecosystem rather than a bolt-on.
 
-### Exploit development
-| Tool | Purpose |
-| --- | --- |
-| shellforge | Shellcode assembler and encoder for four architectures |
-| gadgetrip | ELF64 ROP gadget finder |
-| breacher | Public CVE verification runner with evidence verdicts |
-| deserf | Java deserialization payload forge |
-| fridascript | Frida hook script compiler for mobile assessments |
+**The toolkit.** Small, focused, dependency-free tools, each covering one attack or defence
+surface completely. Dozens are public today across recon, web and API attacks, Active
+Directory and network, and exploit development — on the way to a target of **2,000
+offensive and defensive tools**.
 
-### Directory and network attacks
-| Tool | Purpose |
-| --- | --- |
-| hark | Kerberos pre-auth enumeration and password spraying |
-| sharpview | Active Directory enumeration over raw LDAP |
-| roastly | Kerberoasting and AS-REP roast auditor |
-| gppass | Group Policy Preferences cpassword decryptor |
-| adcsmap | ADCS certificate template enumerator |
-| smblick | SMB2 null session and share enumerator |
-| snmpprobe | SNMP community scanner and MIB walker |
-| axfrprobe | DNS zone transfer prober and subdomain brute |
-| macframe | ARP scanner and rogue DHCP detector |
-| ldapwalk | LDAP enumeration and filter injection prober |
-| linproo | Linux privilege escalation enumerator |
-| mqttstroll | MQTT broker auditor |
-| modbuspoke | Modbus TCP register tester |
-| pktglyph | tshark Lua dissectors for ICS and IoT protocols |
-| ikeprobe | IKE aggressive mode PSK prober |
-| btprobe | Bluetooth SDP prober |
-| canpeek | CAN bus lab tester |
-| fwmolt | Firmware unpacker |
-| apkpatch | APK repack and pinning bypass for testing |
-| laraveltap | Laravel misconfiguration exploiter |
+**Platforms.** Open alternatives to the heavy commercial suites: a web application security
+platform in the spirit of Burp Suite, and a vulnerability assessment platform in the spirit
+of Nessus — scriptable, transparent and free.
 
-### Supporting tools
-| Tool | Purpose |
-| --- | --- |
-| cram | Credential tester and wordlist generator |
-| wordlists | Original wordlists generated by cram |
-| thicket | Dependency vulnerability scanner |
-| crater | CVE lookup for detected technologies |
-| quarry | Exploit search across Exploit-DB and Metasploit |
-| cinder | TLS and SSL posture auditor |
-| forge | JWT attack toolkit |
-| quilljwt | JWT attack toolkit in TypeScript |
-| framescout | gRPC-Web and protobuf wire decoder |
-| sseharvest | Server-Sent Events attack workbench |
-| normwarp | Charset and Unicode normalisation fuzzer |
-| quillrig | Caido plugins |
-| hexquill | Burp Suite extensions |
-| prism | iOS application analysis workbench |
-| siphon | Play Store APK fetcher |
-| molt | Windows PE to Linux artifact converter |
-| icma | Multi-agent coordination MCP |
+**One architecture.** A single gateway that ties the distribution, browser, tools and
+platforms together, so the pieces reinforce each other instead of standing alone.
 
 ## Principles
 
 - **Dependency-free.** Standard libraries only. One binary or one script.
 - **Evidence-based.** A feature exists only if a test proves it.
 - **Sharp scope.** Each tool does one thing completely.
-- **Authorised use only.** Every tool is for testing systems you own or are
-  permitted to assess.
+- **Open source.** The whole ecosystem, in the open.
+- **Authorised use only.** Every tool is for systems you own or are permitted to assess.
+
+## Where we are
+
+The toolkit is live and growing; the distribution, browser and platforms are in active
+development, and branding and design are on the way. Follow along —
+[browse the repositories](https://github.com/orgs/fecailabs/repositories).
 
 ## License
 
-MIT across the toolkit unless a repository states otherwise.
+MIT across the ecosystem unless a repository states otherwise.
