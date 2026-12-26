@@ -12,9 +12,9 @@ vision toward a hardened, cohesive whole.
 
 ## The ecosystem
 
-**Distribution.** An open-source operating system shaped for offensive work and everyday
-use — a single environment that is ready to operate from out of the box, without the usual
-assembly.
+**Satuk OS.** Our own open-source operating system, shaped for offensive work and everyday
+use — a themed, cohesive desktop that is ready to operate from out of the box, without the
+usual assembly.
 
 **Afaq Browser.** Our own browser: privacy-first, security-aware, and built to be the
 day-to-day front door of the ecosystem rather than a bolt-on.
